@@ -186,7 +186,7 @@
         <parallel_text xml:lang="nob" location=""/>
         <parallel_text xml:lang="rus" location=""/>
         <parallel_text xml:lang="sma" location=""/>
-        <parallel_text xml:lang="sme" location="index2.php_option=com_content_task=view_id=102_lang=davvi.html"/>
+        <parallel_text xml:lang="sme" location="index2.php_option=com_content_task=view_id=102_lang=davvi.correct.txt"/>
         <parallel_text xml:lang="smj" location=""/>
         <parallel_text xml:lang="smn" location=""/>
         <parallel_text xml:lang="sms" location=""/>
