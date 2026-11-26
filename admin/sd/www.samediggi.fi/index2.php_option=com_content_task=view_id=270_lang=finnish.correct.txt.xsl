@@ -189,7 +189,7 @@
         <parallel_text xml:lang="sme" location="index2.php_option=com_content_task=view_id=270_lang=davvi.correct.txt"/>
         <parallel_text xml:lang="smj" location=""/>
         <parallel_text xml:lang="smn" location="index2.php_option=com_content_task=view_id=270_lang=anaras.correct.txt"/>
-        <parallel_text xml:lang="sms" location="index2.php_option=com_content_task=view_id=270_lang=nuortta.html"/>
+        <parallel_text xml:lang="sms" location="index2.php_option=com_content_task=view_id=270_lang=nuortta.correct.txt"/>
         <parallel_text xml:lang="swe" location=""/>
     </xsl:variable>
 
